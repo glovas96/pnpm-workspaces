@@ -1,0 +1,10 @@
+{
+  "name": "pnpm-workspaces",
+  "private": true,
+  "packageManager": "pnpm@7.33.7",
+  "scripts": {
+    "build": "pnpm -r run build",
+    "build:app": "pnpm --filter @lab/web-app run build",
+    "build:ui": "pnpm --filter @lab/ui run build"
+  }
+}
