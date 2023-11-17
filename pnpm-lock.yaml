@@ -1,0 +1,15 @@
+lockfileVersion: 5.4
+
+importers:
+
+  .:
+    specifiers: {}
+
+  packages/ui:
+    specifiers: {}
+
+  packages/web-app:
+    specifiers:
+      '@lab/ui': workspace:*
+    dependencies:
+      '@lab/ui': link:../ui
